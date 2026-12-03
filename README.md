@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @MKim949
 - 👀 I’m interested in Audio/Speech, Physical AI & VLA, WAM
 - 🌱 I’m currently learning Physical AI
+![](./profile-3d-contrib/profile-gitblock.svg)
 <!-- - 💞️ I’m looking to collaborate on -->
 <!-- - 📫 How to reach me ...
 - 😄 Pronouns: ...
