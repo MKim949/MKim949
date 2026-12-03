@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @MKim949
-- 👀 I’m interested in Audio/Speech
-- 🌱 I’m currently learning STT/TTS
+- 👀 I’m interested in Audio/Speech, Physical AI & VLA, WAM
+- 🌱 I’m currently learning Physical AI
 <!-- - 💞️ I’m looking to collaborate on -->
 <!-- - 📫 How to reach me ...
 - 😄 Pronouns: ...
