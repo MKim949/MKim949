@@ -1,0 +1,27 @@
+name: Grow bonsai
+
+on:
+  schedule: # 15:17 UTC == 00:17 KST
+    - cron: "17 15 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/bonsai.py", ".github/workflows/bonsai.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/bonsai.py "${{ github.repository_owner }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add bonsai/day.svg bonsai/night.svg
+          git diff --cached --quiet || { git commit -m "grow bonsai"; git pull --rebase; git push; }
